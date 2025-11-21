@@ -1845,7 +1845,23 @@ input, select, textarea {
 				}
 
 				ul.social li a.fa-github {
-					background-color: #FAFAFA;
+					background-color: #171515;
+				}
+
+				ul.social li a.fa-github:before {
+					color: #ffffff !important;
+				}
+
+				ul.social li a.fa-envelope:before {
+					color: #ffffff !important;
+				}
+
+				ul.social li a.fa-linkedin-in {
+					background-color: #0A66C2;
+				}
+
+				ul.social li a.fa-linkedin-in:before {
+					color: #ffffff !important;
 				}
 
 				ul.social li a.fa-rss {
